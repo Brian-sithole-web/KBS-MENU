@@ -1,0 +1,131 @@
+:root {
+  --charcoal: #14110f;
+  --cream: #f7f0e6;
+  --gold: #e8b84a;
+  --line: rgba(232, 184, 74, 0.28);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top, rgba(224, 106, 26, 0.18), transparent 34%),
+    var(--charcoal);
+  color: var(--cream);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  padding: 12px 16px;
+  background: rgba(20, 17, 15, 0.94);
+  border-bottom: 1px solid var(--line);
+}
+
+.topbar a {
+  color: var(--cream);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 24px 18px 8px;
+}
+
+.hero img {
+  width: 112px;
+  height: 112px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  letter-spacing: 0.14em;
+  font-size: 32px;
+}
+
+.hero p {
+  margin: 8px 0 0;
+  color: var(--gold);
+  letter-spacing: 0.16em;
+  font-size: 13px;
+}
+
+.boards {
+  width: min(1180px, calc(100% - 24px));
+  margin: 18px auto 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+figure {
+  margin: 0;
+  background: #0d0b0a;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 12px;
+}
+
+figcaption {
+  margin: 0 0 10px;
+  color: var(--gold);
+  letter-spacing: 0.08em;
+  font-size: 14px;
+}
+
+figure a {
+  display: block;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.contact {
+  text-align: center;
+  padding: 12px 16px 36px;
+}
+
+.contact a {
+  color: var(--gold);
+  font-size: 22px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+@media (max-width: 800px) {
+  .boards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+}
